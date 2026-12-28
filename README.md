@@ -1,4 +1,11 @@
-### Hi, I'm Essam Alasqalani
+<div align="center">
+  <h1>Hi, I'm Essam Alasqalani</h1>
+  <p>
+    <strong>Frontend Developer</strong> • <strong>Web Automation Engineer</strong> • <strong>Security Researcher</strong>
+  </p>
+</div>
+
+---
 
 Frontend Developer (**React**, **TypeScript**) & **Web Automation** Engineer, backed by a **2-year background in Offensive Security, Vulnerability Research, and Malware Analysis**.
 
