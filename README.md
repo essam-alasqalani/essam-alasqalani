@@ -8,6 +8,10 @@ I build clean web applications and reliable browser automation/scraping workflow
 
 ### Tech Stack & Skills
 
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=react,ts,js,tailwind,nodejs,git,github,vscode" alt="Tech Stack" />
+</p>
+
 * **Frontend:** React, TypeScript, JavaScript, Tailwind CSS, React Router, TanStack Query
 * **Automation & Scraping:** Playwright, Node.js, n8n
 * **Security Background:** Vulnerability Research, Web Security, Malware Analysis & Research, OSINT
